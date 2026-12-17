@@ -1,0 +1,11 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+# Distribution / packaging
+dist/
+build/
+wheels/
+*.egg-info/
+
+# Vitural environment
+.venv
